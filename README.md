@@ -1,4 +1,4 @@
-# Algorithms-Project
+# document-similarity-checker
 This is the Algorithm project named Document Similarity Checker Using LCS, that I made my Algorithm course CSE246. 
 This project relates to the real world like
 1. Plagiarism Detection
